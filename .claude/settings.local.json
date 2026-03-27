@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:platform.iflow.cn)",
+      "WebSearch",
+      "Bash(claude:*)",
+      "Bash(npx skills:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:api.github.com)",
+      "Bash(git clone:*)",
+      "Skill(update-config)",
+      "Bash(git -C D:/code/iflow-cli-test status)",
+      "Bash(npm install:*)",
+      "Bash(uv sync:*)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(git add:*)"
+    ]
+  },
+  "enabledPlugins": {
+    "superpowers@claude-plugins-official": true
+  }
+}
